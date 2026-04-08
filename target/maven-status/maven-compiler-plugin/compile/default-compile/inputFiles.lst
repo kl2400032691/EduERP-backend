@@ -1,0 +1,16 @@
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\BackendSpringApplication.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\config\CorsConfig.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\config\SeedDataConfig.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\controller\ApiController.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\model\Attendance.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\model\ChatMessage.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\model\QrCode.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\model\Student.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\model\StudentMark.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\model\Teacher.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\repository\AttendanceRepository.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\repository\ChatMessageRepository.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\repository\QrCodeRepository.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\repository\StudentMarkRepository.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\repository\StudentRepository.java
+C:\Users\kowta\frontend\backend-spring\src\main\java\com\eduerp\backend\repository\TeacherRepository.java
